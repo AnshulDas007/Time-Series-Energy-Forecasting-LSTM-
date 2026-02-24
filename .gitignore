@@ -1,0 +1,26 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Output artifacts
+output/
+
+# Dataset (too large for version control — download separately)
+household_power_consumption.txt
+
+# OS
+Thumbs.db
+.DS_Store
